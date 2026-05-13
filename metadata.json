@@ -1,0 +1,8 @@
+{
+  "name": "DorkSonar",
+  "description": "Advanced Google Dorking tool for subdomain enumeration and discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
